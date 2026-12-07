@@ -19,7 +19,7 @@ RUN pip install --no-cache-dir --prefix=/install -e ".[observability]"
 # --- Node.js builder stage ---
 # Forge runs the target repo's test suite. Without Node every JS/TS PR's tests
 # were reported as skipped, which makes the CI result incomplete, never passed.
-FROM node:24.21.0-bookworm-slim@sha256:2fe369e969550cde8e867afc3fe370b260140cab4a23d467074295b42163d553 AS node-builder
+FROM node:24.23.0-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f AS node-builder
 
 RUN npm install -g pnpm@9 && pnpm --version
 
